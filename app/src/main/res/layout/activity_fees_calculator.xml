@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fee Calculator"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FF000000"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Your Training Fees"
+            android:textSize="18sp"
+            android:textColor="#FF424242"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Course Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Your Courses"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF000000"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Course Checkboxes -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Six-Month Courses -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Six-Month Courses (R1500 each)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FF2E7D32"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbFirstAid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="First Aid"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbSewing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sewing"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbLandscaping"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Landscaping"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbLifeSkills"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Life Skills"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Six-Week Courses -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Six-Week Courses (R750 each)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFF9800"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbChildMinding"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Child Minding"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbCooking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cooking"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbGardenMaintenance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Garden Maintenance"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+
+        <!-- Calculation Results -->
+        <TextView
+            android:id="@+id/tvSubtotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subtotal: R0"
+            android:textSize="16sp"
+            android:textColor="#FF424242"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/tvDiscount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discount: R0"
+            android:textSize="16sp"
+            android:textColor="#FF424242" />
+
+        <TextView
+            android:id="@+id/tvVAT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VAT (15%): R0"
+            android:textSize="16sp"
+            android:textColor="#FF424242" />
+
+        <!-- Total Fee -->
+        <TextView
+            android:id="@+id/tvTotalFee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: R0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FF2E7D32"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Calculate Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Total"
+            android:textAllCaps="false"
+            android:backgroundTint="#FF2E7D32"
+            android:textColor="#FFFFFFFF"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Reset Button -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset Selection"
+            android:textAllCaps="false"
+            android:backgroundTint="#FF2196F3"
+            android:textColor="#FFFFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>

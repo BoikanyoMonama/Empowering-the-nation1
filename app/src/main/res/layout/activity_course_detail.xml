@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Course Title -->
+        <TextView
+            android:id="@+id/tvCourseTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Comprehensive First Aid Training"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FF000000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Duration -->
+        <TextView
+            android:id="@+id/tvDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6 Months"
+            android:textSize="20sp"
+            android:textColor="#FF2E7D32"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Course Purpose -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course Purpose"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF000000"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvCoursePurpose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To complete the First Aid training and provide comprehensive emergency response skills for domestic and gardening professionals."
+            android:textSize="16sp"
+            android:textColor="#FF424242"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#FFBDBDBD"
+            android:layout_marginBottom="32dp" />
+
+        <!-- What You'll Learn -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What You'll Learn"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF000000"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• A training experience in the field of professional learning\n• Emergency response techniques\n• First aid procedures and protocols\n• Safety assessment skills"
+            android:textSize="16sp"
+            android:textColor="#FF424242"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#FFBDBDBD"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Benefits -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Benefits of This Course"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF000000"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Our course training skills are tailored to the needs of the students\n• Professional certification\n• Enhanced employment opportunities\n• Practical hands-on training"
+            android:textSize="16sp"
+            android:textColor="#FF424242"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Enroll Button -->
+        <Button
+            android:id="@+id/btnEnroll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enroll Now"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:backgroundTint="#FF2E7D32"
+            android:textColor="#FFFFFFFF"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Empowering the Nation</string>
+    <string name="home">Home</string>
+    <string name="six_month_courses">Six-Month Courses</string>
+    <string name="six_week_courses">Six-Week Courses</string>
+    <string name="fee_calculator">Fee Calculator</string>
+    <string name="contact_us">Contact Us</string>
+
+    <string name="mission_text">Upskilling domestic workers and gardeners through professional training.</string>
+    <string name="about_text">Empowering the Nation was established in 2022 and offers courses in Johannesburg. Hundreds of domestic workers and gardeners have been trained on both the six-month long Learnerships and six-week Short Skills Training Programmes to empower themselves and can provide more marketable skills.</string>
+
+    <!-- Course Names -->
+    <string name="first_aid">First Aid</string>
+    <string name="sewing">Sewing</string>
+    <string name="landscaping">Landscaping</string>
+    <string name="life_skills">Life Skills</string>
+    <string name="child_minding">Child Minding</string>
+    <string name="cooking">Cooking</string>
+    <string name="garden_maintenance">Garden Maintenance</string>
+</resources>
